@@ -21,3 +21,12 @@ Use Conventional Commits.
 ## Formatting
 
 Keep README updated.
+
+## Commit Convention
+
+Use Conventional Commits:
+
+- feat:
+- fix:
+- docs:
+- chore:
