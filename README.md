@@ -1,22 +1,34 @@
-# AI Capstone
+# FlyRank Capstone
 
-This repository contains my internship capstone project.
+Brief one-line description of what FlyRank is and what problem it solves.
+
+## About
+
+2–3 sentences: internship capstone context, what you are building, and current status
+(e.g. "Early setup — application code in progress").
+
+## Features
+
+- Feature 1 (add as you build)
+- Feature 2
 
 ## Tech Stack
 
-- Node.js
-- Git
-- Cursor AI
-- GitHub
+**Application:** JavaScript, … (add as you choose)
+**Tools:** Node.js, Git, GitHub, Cursor IDE
 
-## Goals
+## Getting Started
 
-- Learn AI-assisted development
-- Build projects using modern workflows
+### Prerequisites
 
-## Installation
+- Node.js 20+ — https://nodejs.org/
+- Git — https://git-scm.com/
 
-1. Install Node.js
-2. Install Git
-3. Clone the repository
-4. Open the project in Cursor
+### Setup
+
+```bash
+git clone https://github.com/<your-username>/flyrank-capstone.git
+cd flyrank-capstone
+npm install
+cp .env.example .env   # when you add env vars
+npm run dev              # when you add scripts
